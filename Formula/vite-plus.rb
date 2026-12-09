@@ -5,11 +5,11 @@ class VitePlus < Formula
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://registry.npmjs.org/@voidzero-dev/vite-plus-cli-darwin-arm64/-/vite-plus-cli-darwin-arm64-1.9.0.tgz"
-    sha256 "a10efb0483ac3a76a1f8b99e6356e03f5b33920dee246bd35c65ae3668c7f48b"
+    url "https://registry.npmjs.org/@voidzero-dev/vite-plus-cli-darwin-arm64/-/vite-plus-cli-darwin-arm64-1.10.0.tgz"
+    sha256 "050a084f8130c9380bd98dcf419d723d856949ddf652ba65f5c8642093804c0a"
   else
-    url "https://registry.npmjs.org/@voidzero-dev/vite-plus-cli-darwin-x64/-/vite-plus-cli-darwin-x64-1.9.0.tgz"
-    sha256 "a5a8eac9ed5149b49c0bfd97c506ff2ea2c8893c99f03bc5c31385726fc88622"
+    url "https://registry.npmjs.org/@voidzero-dev/vite-plus-cli-darwin-x64/-/vite-plus-cli-darwin-x64-1.10.0.tgz"
+    sha256 "df6af6251520e43536ebd7d355a83c4d9830f29f9fc59a515aa8d1a3dae0f819"
   end
 
   def install
