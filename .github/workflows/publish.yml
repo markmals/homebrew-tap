@@ -1,7 +1,10 @@
 name: brew pr-pull
 
+# GitHub blocks pull_request_target on public repositories by default since December 2026.
+# Only pull requests from this repository's own branches publish: a fork's run gets a read-only
+# token, and the job skips it.
 on:
-  pull_request_target:
+  pull_request:
     types:
       - labeled
 
@@ -12,7 +15,7 @@ permissions:
 
 jobs:
   pr-pull:
-    if: contains(github.event.pull_request.labels.*.name, 'pr-pull')
+    if: contains(github.event.pull_request.labels.*.name, 'pr-pull') && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-22.04
     steps:
       - name: Set up Homebrew
