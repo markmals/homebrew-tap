@@ -1,0 +1,110 @@
+{
+  "name": "pkg",
+  "full_name": "markmals/tap/pkg",
+  "tap": "markmals/tap",
+  "oldnames": [],
+  "aliases": [],
+  "versioned_formulae": [],
+  "desc": "Install and find packages with mise, recording each one in your mise config",
+  "license": "MIT",
+  "homepage": "https://gotpkg.dev",
+  "versions": {
+    "stable": "0.1.3",
+    "head": "HEAD",
+    "bottle": true
+  },
+  "urls": {
+    "stable": {
+      "url": "https://github.com/gotpkg/pkg.git",
+      "tag": "v0.1.3",
+      "revision": "41ccc4ae20137fd076cb536b5ce8696bca48d66f",
+      "using": null,
+      "checksum": null
+    },
+    "head": {
+      "url": "https://github.com/gotpkg/pkg.git",
+      "branch": "main",
+      "using": null
+    }
+  },
+  "patches": [],
+  "local_patch_checksums": {},
+  "revision": 0,
+  "version_scheme": 0,
+  "compatibility_version": null,
+  "autobump": true,
+  "no_autobump_message": null,
+  "skip_livecheck": false,
+  "bottle": {
+    "stable": {
+      "rebuild": 0,
+      "root_url": "https://github.com/markmals/homebrew-tap/releases/download/pkg-0.1.3",
+      "files": {
+        "arm64_golden_gate": {
+          "cellar": ":any_skip_relocation",
+          "url": "https://github.com/markmals/homebrew-tap/releases/download/pkg-0.1.3/pkg-0.1.3.arm64_golden_gate.bottle.tar.gz",
+          "sha256": "b3243a63922f5a340de1405caa231d55f79a21890f5c0a555780dd52aa107a05"
+        },
+        "arm64_tahoe": {
+          "cellar": ":any_skip_relocation",
+          "url": "https://github.com/markmals/homebrew-tap/releases/download/pkg-0.1.3/pkg-0.1.3.arm64_tahoe.bottle.tar.gz",
+          "sha256": "705f4bb003c1c9e29fca04b70ca1db6c36cc1d6594dd289f9958dc3ef1d97063"
+        },
+        "arm64_sequoia": {
+          "cellar": ":any_skip_relocation",
+          "url": "https://github.com/markmals/homebrew-tap/releases/download/pkg-0.1.3/pkg-0.1.3.arm64_sequoia.bottle.tar.gz",
+          "sha256": "79d6774cc6c596e23a508795b17d3975e821798724163cdf4bb1933a8c83d167"
+        },
+        "x86_64_linux": {
+          "cellar": ":any",
+          "url": "https://github.com/markmals/homebrew-tap/releases/download/pkg-0.1.3/pkg-0.1.3.x86_64_linux.bottle.tar.gz",
+          "sha256": "024d48e33f5529d7402436b05a3d064132b4f1b14cb59abbc5270d85a48caa3f"
+        }
+      }
+    }
+  },
+  "pour_bottle_only_if": null,
+  "keg_only": false,
+  "keg_only_reason": null,
+  "options": [],
+  "build_dependencies": [
+    "rust"
+  ],
+  "dependencies": [],
+  "test_dependencies": [],
+  "recommended_dependencies": [],
+  "optional_dependencies": [],
+  "no_linkage_dependencies": [],
+  "uses_from_macos": [],
+  "uses_from_macos_bounds": [],
+  "requirements": [],
+  "conflicts_with": [],
+  "conflicts_with_reasons": [],
+  "link_overwrite": [],
+  "caveats": "pkg installs and records everything through mise 2026.11.9 or later, which\nit runs from PATH or from PKG_MISE. Install mise from https://mise.jdx.dev.\n\n`pkg setup` installs mise too, but it also declares github:gotpkg/pkg in\nyour mise config, which installs a second copy of pkg beside this one.\n",
+  "installed": [],
+  "linked_keg": null,
+  "pinned": false,
+  "outdated": false,
+  "deprecated": false,
+  "deprecation_date": null,
+  "deprecation_reason": null,
+  "deprecation_replacement_formula": null,
+  "deprecation_replacement_cask": null,
+  "deprecate_args": null,
+  "disabled": false,
+  "disable_date": null,
+  "disable_reason": null,
+  "disable_replacement_formula": null,
+  "disable_replacement_cask": null,
+  "disable_args": null,
+  "post_install_steps": [],
+  "post_install_defined": false,
+  "service": null,
+  "tap_git_head": "9cddf5b9a7abf6ca0db6663961d9756a37132f92",
+  "ruby_source_path": "Formula/pkg.rb",
+  "ruby_source_checksum": {
+    "sha256": "2f60817a075c75d33f15d0d11463b8d99bbbd02c8b0efcdd0b12209562420702"
+  },
+  "variations": {}
+}
