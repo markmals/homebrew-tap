@@ -19,7 +19,16 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: Set up Homebrew
+        id: set-up-homebrew
         uses: Homebrew/actions/setup-homebrew@main
+
+      # setup-homebrew checks out the pull request's merge commit; pr-pull applies the pull
+      # request's commits to main itself.
+      - name: Start from main
+        working-directory: ${{ steps.set-up-homebrew.outputs.repository-path }}
+        run: |
+          git fetch origin main
+          git checkout --force -B main FETCH_HEAD
 
       - name: Set up git
         uses: Homebrew/actions/git-user-config@main
