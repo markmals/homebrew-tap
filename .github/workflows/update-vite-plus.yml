@@ -45,11 +45,11 @@ jobs:
           X64_SHA=$(curl -sfL "$X64_URL" | shasum -a 256 | awk '{print $1}')
 
           # Verify both checksums are valid (64 hex chars)
-          if ! echo "$ARM64_SHA" | grep -qE '^[0-9a-f]{64}$'; then
+          if ! grep -qE '^[0-9a-f]{64}$' <<< "$ARM64_SHA"; then
             echo "::error::Failed to compute ARM64 checksum"
             exit 1
           fi
-          if ! echo "$X64_SHA" | grep -qE '^[0-9a-f]{64}$'; then
+          if ! grep -qE '^[0-9a-f]{64}$' <<< "$X64_SHA"; then
             echo "::error::Failed to compute x64 checksum"
             exit 1
           fi
