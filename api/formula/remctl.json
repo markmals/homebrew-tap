@@ -7,7 +7,7 @@
   "versioned_formulae": [],
   "desc": "Power-user CLI for Apple Reminders",
   "license": "MIT",
-  "homepage": "https://github.com/markmals/remctl",
+  "homepage": "https://github.com/proj-theseus/remctl",
   "versions": {
     "stable": "0.3.0",
     "head": "HEAD",
@@ -15,14 +15,14 @@
   },
   "urls": {
     "stable": {
-      "url": "https://github.com/markmals/remctl/archive/refs/tags/v0.3.0.tar.gz",
+      "url": "https://github.com/proj-theseus/remctl/archive/refs/tags/v0.3.0.tar.gz",
       "tag": null,
       "revision": null,
       "using": null,
       "checksum": "076ba09eb5220245034f3b22c7e0e631516fdfba62b086b3a41b23e0677870c2"
     },
     "head": {
-      "url": "https://github.com/markmals/remctl.git",
+      "url": "https://github.com/proj-theseus/remctl.git",
       "branch": "main",
       "using": null
     }

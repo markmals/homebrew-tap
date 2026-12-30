@@ -1,10 +1,10 @@
 class ApplePlatformTools < Formula
   desc "Agent-first CLIs for Apple SDK, Mach-O, and live UI inspection"
-  homepage "https://github.com/markmals/apple-platform-tools"
-  url "https://github.com/markmals/apple-platform-tools.git",
+  homepage "https://github.com/proj-theseus/apple-platform-tools"
+  url "https://github.com/proj-theseus/apple-platform-tools.git",
       tag:      "v0.1.0",
       revision: "b78b83d6580dbab2d75f5a3e5b53f4a5f30b17ed"
-  head "https://github.com/markmals/apple-platform-tools.git", branch: "main"
+  head "https://github.com/proj-theseus/apple-platform-tools.git", branch: "main"
 
   bottle do
     root_url "https://github.com/markmals/homebrew-tap/releases/download/apple-platform-tools-0.1.0"
